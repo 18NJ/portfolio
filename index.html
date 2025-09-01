@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jetti Navya - Portfolio</title>
+  <style>
+    /* ===== Reset and Global Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      line-height: 1.6;
+    }
+    a {
+      color: #00d4ff;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    a:hover {
+      color: #ff9800;
+    }
+
+    /* ===== Layout ===== */
+    .container {
+      display: flex;
+      height: 100vh;
+      width: 100%;
+    }
+
+    /* Left panel */
+    .left-panel {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(8px);
+      border-right: 2px solid rgba(255, 255, 255, 0.1);
+    }
+    .left-panel h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #00d4ff;
+      text-shadow: 0 0 10px #00d4ff;
+    }
+    .left-panel p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+    .nav-links a {
+      display: block;
+      margin: 10px 0;
+      font-weight: 600;
+    }
+
+    /* Right panel */
+    .right-panel {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .right-panel img {
+      max-width: 80%;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0, 212, 255, 0.7);
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #00d4ff;
+    }
+    section p, section ul {
+      font-size: 1.1rem;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    /* Contact */
+    .contact-info a {
+      display: block;
+      margin: 5px 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        height: auto;
+      }
+      .left-panel, .right-panel {
+        border: none;
+        padding: 20px;
+      }
+      .right-panel img {
+        max-width: 60%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <div class="container">
+    <div class="left-panel">
+      <h1>Jetti Navya</h1>
+      <p>B.Tech 3rd Year | Information Technology<br>
+         Tirumala Engineering College</p>
+      <div class="nav-links">
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#academics">Academics</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="right-panel">
+      <img src="assets/navya.jpg" alt="Navya's Profile Picture" />
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Jetti Navya, a passionate B.Tech 3rd-year student in Information Technology
+      at Tirumala Engineering College. I completed my Intermediate at Sri Chaitanya College
+      with excellent academic performance. I aim to build a strong career in software
+      development and emerging technologies.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5, CSS3, Responsive Design</li>
+      <li>Basic Java, Python, C Programming</li>
+      <li>Database Knowledge: SQL</li>
+      <li>Tools: Git, VS Code</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>Portfolio Website - Built using HTML and CSS (this site!)</li>
+      <li>Mini Project - Student Management System (C Programming)</li>
+      <li>Data Analysis - Using Python and Pandas (Learning Project)</li>
+    </ul>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li><a href="#">OneRoadmap Data Analyst Certificate</a></li>
+      <li><a href="#">Infosys Springboard Internship Certificate</a></li>
+      <li><a href="#">Flipkart GRiD Preparation Course</a></li>
+      <li><a href="#">HTML & CSS Mastery Course</a></li>
+      <li><a href="#">Python for Beginners Certification</a></li>
+    </ul>
+  </section>
+
+  <!-- Academics -->
+  <section id="academics">
+    <h2>Academics</h2>
+    <p>
+      <strong>B.Tech (IT):</strong> Tirumala Engineering College (2023–2027) – Pursuing<br>
+      <strong>Intermediate:</strong> Sri Chaitanya College – Completed with good percentage<br>
+      <strong>Schooling:</strong> [ZP Girls High School] – Excellent foundation in core subjects
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <a href="jettinavya66@gmail.com">📧 navya.jetti@example.com</a>
+      <a href="tel:+6281005185">📱 +91 6281005185</a>
+      <a href="https://github.com/18NJ" target="_blank">💻 GitHub</a>
+      <a href="https://www.linkedin.com/in/navya-jetti-858b78364/" target="_blank">🔗 LinkedIn</a>
+    </div>
+  </section>
+
+  <footer style="text-align:center; padding:20px; border-top:1px solid rgba(255,255,255,0.2); margin-top:20px;">
+    © 2025 Jetti Navya | Built with ❤️ using HTML & CSS
+  </footer>
+</body>
+</html>
